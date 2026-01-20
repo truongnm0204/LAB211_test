@@ -23,4 +23,8 @@
 hs_err_pid*
 replay_pid*
 /HomestayBookingManagement/dist/
-/SoftwareDeveloperManagement/build/
+*/build/
+*xml
+*.properties
+
+
